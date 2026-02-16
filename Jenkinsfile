@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Pull') {
             steps {
-                git 'https://github.com/<yourname>/flask-backend.git'
+                git 'https://github.com/Raushik10/flask-backend.git'
             }
         }
         stage('Install') {
